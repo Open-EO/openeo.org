@@ -10,7 +10,7 @@ lab](https://remotesensing.vito.be/) hosted the first
 openEO _week of intensive collaboration_, in Mol,
 Belgium. Thirteen developers from 8 different partners
 gathered to discuss, and work on realising the [first three use
-cases](https://appelmar.github.io/openeo-api-docs/poc/index.html),
+cases](https://github.com/Open-EO/openeo-api/blob/0.0.2/docs/docs/poc.md),
 which are planned to be delivered in Month 6 (March 2018):
 
 > First week of intense collaboration for #openEO @VITO_RS_, drafting a first API and doing use cases. @MundialisInfo @EODC_GmbH #ifgi @CopernicusEU @sinergise @EURAC #JRC [pic.twitter.com/9uCYd9A96S](https://t.co/9uCYd9A96S)

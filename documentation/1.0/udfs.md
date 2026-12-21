@@ -74,6 +74,6 @@ Running UDFs in the Web Editor just requires you to drag the `run_udf` process i
 
 ## Back-ends
 
-If you'd like to offer user-defined functions for your users, you need to implement either the process [`run_udf`](processes.md#run_udf) or [`run_udf_externally`](processes.md#run_udf_externally) (or both). Both usually require you to access UDF servers via the [UDF API](https://open-eo.github.io/openeo-udf/api_docs/). For the process `run_udf` you may bypass the API and exchange data directly between the openEO back-end and the openEO UDF servers for performance reasons.
+If you'd like to offer user-defined functions for your users, you need to implement either the process [`run_udf`](processes.md#run_udf) or [`run_udf_externally`](processes.md#run_udf_externally) (or both). Both usually require you to access UDF servers via the [UDF API](https://github.com/Open-EO/openeo-udf). For the process `run_udf` you may bypass the API and exchange data directly between the openEO back-end and the openEO UDF servers for performance reasons.
 
 `run_udf` allows users to run their code on your infrastructure. This can be done using one of the UDF server implementations in [Python](https://github.com/Open-EO/openeo-udf) or [R](https://github.com/Open-EO/openeo-r-udf). Please note that both UDF servers are **drafts** and still need work to improve performance and make them secure! This is not yet an out-of-the-box solution for running UDFs securely and fast.

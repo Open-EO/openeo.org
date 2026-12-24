@@ -11,13 +11,9 @@ author: Matthias Schramm
 
 ---
 
-openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CEST in two parts) and encourages interested parties to register for this event at [https://ec.europa.eu/eusurvey/runner/openEOUserWorkshop](https://ec.europa.eu/eusurvey/runner/openEOUserWorkshop).
+openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CEST in two parts) and encourages interested parties to register for this event.
 
 **Needed preparation:** Manuals for installing the various client APIs, recommended for testing openEO in guided sessions, can be found in the *User Documentation* under *[Getting Started](../documentation/1.0/)*.
-
-**User questionnaire:** Please help us also by spending some minutes for this [user questionnaire](https://ec.europa.eu/eusurvey/runner/OpenEOFinalUserWorkshop).
-
-**Access details**: Please click the session topics below to connect to the corresponding sessions in Microsoft Teams.
 
 **Agenda:**
 
@@ -39,35 +35,35 @@ openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CES
       <td>1.1</td>
       <td>10:30h</td>
       <td>30min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Introduction into openEO + technical overview</a></td>
+      <td>Introduction into openEO + technical overview</td>
       <td> </td>
     </tr>
     <tr>
       <td>1.2</td>
       <td>11:00h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Overview backends</a></td>
+      <td>Overview backends</td>
       <td> </td>
     </tr>
     <tr>
       <td>1.3</td>
       <td>11:20h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Overview processes + documentation</a></td>
+      <td>Overview processes + documentation</td>
       <td> </td>
     </tr>
     <tr>
       <td>1.4</td>
       <td>11:40h</td>
       <td>5min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Installation of openEO</a></td>
+      <td>Installation of openEO</td>
       <td> </td>
     </tr>
     <tr>
       <td>1.5</td>
       <td>11:45h</td>
       <td>15min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Q/A: Backends, Installation, Q/A Chat</a></td>
+      <td>Q/A: Backends, Installation, Q/A Chat</td>
       <td>Questionaire</td>
     </tr>
     <tr>
@@ -94,7 +90,7 @@ openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CES
       <td>2.1</td>
       <td>14:00h</td>
       <td>5min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Welcome back / Ways for users to approach to openEO</a></td>
+      <td>Welcome back / Ways for users to approach to openEO</td>
       <td> </td>
     </tr>
     <tr>
@@ -104,14 +100,14 @@ openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CES
       <td>2.2a</td>
       <td>14:05h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Python Client</a></td>
+      <td>Python Client</td>
       <td rowspan=2>Parallel session</td>
     </tr>
     <tr>
       <td>2.2b</td>
       <td>14:05h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3iWreUB" target="_blank">JavaScript Client + mobile application</a></td>
+      <td>JavaScript Client + mobile application</td>
     </tr>
     <tr>
       <td></td>
@@ -126,14 +122,14 @@ openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CES
       <td>2.3a</td>
       <td>14:30h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Web Editor + QGIS</a></td>
+      <td>Web Editor + QGIS</td>
       <td rowspan=2>Parallel session</td>
     </tr>
     <tr>
       <td>2.3b</td>
       <td>14:30h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3iWreUB" target="_blank">R Client</a></td>
+      <td>R Client</td>
     </tr>
     <tr>
       <td></td>
@@ -148,39 +144,39 @@ openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CES
       <td>2.4a</td>
       <td>14:55h</td>
       <td>60min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Guided room for users to test the R Client</a></td>
+      <td>Guided room for users to test the R Client</td>
       <td rowspan=3>Parallel session</td>
     </tr>
     <tr>
       <td>2.4b</td>
       <td>14:55h</td>
       <td>60min</td>
-      <td><a href="https://bit.ly/3iWreUB" target="_blank">Guided room for users to test the Python Client</a></td>
+      <td>Guided room for users to test the Python Client</td>
     </tr>
     <tr>
       <td>2.4c</td>
       <td>14:55h</td>
       <td>60min</td>
-      <td><a href="https://bit.ly/31bt2mH" target="_blank">Guided room for users to test other clients</a></td>
+      <td>Guided room for users to test other clients</td>
     </tr>
     <tr>
       <td>2.5a</td>
       <td>15:55h</td>
       <td>15min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Q/A and Discussions: R Client</a></td>
+      <td>Q/A and Discussions: R Client</td>
       <td rowspan=3>Parallel session</td>
     </tr>
     <tr>
       <td>2.5b</td>
       <td>15:55h</td>
       <td>15min</td>
-      <td><a href="https://bit.ly/3iWreUB" target="_blank">Q/A and Discussions: Python</a></td>
+      <td>Q/A and Discussions: Python</td>
     </tr>
     <tr>
       <td>2.5c</td>
       <td>15:55h</td>
       <td>15min</td>
-      <td><a href="https://bit.ly/31bt2mH" target="_blank">Q/A and Discussions: Other clients</a></td>
+      <td>Q/A and Discussions: Other clients</td>
     </tr>
     <tr>
       <th colspan=5>Wrap up</th>
@@ -189,7 +185,7 @@ openEO hosts a (virtual) user workshop on **19 October 2020** (10:30 - 16:30 CES
       <td>2.6</td>
       <td>16:10h</td>
       <td>20min</td>
-      <td><a href="https://bit.ly/3lLblSX" target="_blank">Q/A; Discussion on user needs, future work</a></td>
+      <td>Q/A; Discussion on user needs, future work</td>
       <td> </td>
     </tr>
   </tbody>

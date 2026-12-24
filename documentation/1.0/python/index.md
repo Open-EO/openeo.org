@@ -248,7 +248,7 @@ datacube = datacube.process(
 )
 ```
 
-This applies the [`ndvi` process](https://docs.openeo.cloud/processes/#ndvi) to the datacube with the arguments of "data", "nir" and "red" (This example assumes a datacube with bands `B8` and `B4`).
+This applies the [`ndvi` process](https://processes.openeo.org/#ndvi) to the datacube with the arguments of "data", "nir" and "red" (This example assumes a datacube with bands `B8` and `B4`).
 
 
 ::: tip Note
@@ -305,7 +305,7 @@ in a folder "output".
 
 ::: tip
 The official openEO Python Client documentation has more information
-on [batch job basics](https://open-eo.github.io/openeo-python-client/basics.html#managing-jobs-in-openeo) 
+on [batch job basics](https://open-eo.github.io/openeo-python-client/basics.html#batch-jobs-asynchronous-execution) 
 or [more detailed batch job (result) management](https://open-eo.github.io/openeo-python-client/batch_jobs.html)
 :::
 
@@ -390,7 +390,7 @@ The [source code](https://github.com/Open-EO/openeo-python-client/blob/c21b928ab
 If your use case can not be accomplished with the [default processes](../processes.md) of openEO, you can define a [user defined function](../glossary.md#user-defined-function-udf).
 Therefore, you can create a Python function that will be executed at the back-end and functions as a process in your process graph.
 
-Detailed information about Python UDFs can be found in the [official documentation](https://open-eo.github.io/openeo-python-client/udf.html) as well as examples in the [Python client repository](https://github.com/Open-EO/openeo-python-client/tree/master/examples/udf). 
+Detailed information about Python UDFs can be found in the [official documentation](https://open-eo.github.io/openeo-python-client/udf.html) as well as examples in the [openEO Community Examples](https://github.com/Open-EO/openeo-community-examples). 
 
 
 ## Additional Information
@@ -398,6 +398,6 @@ Detailed information about Python UDFs can be found in the [official documentati
 Additional information and resources about the openEO Python Client Library:
 
 * [Example scripts](https://github.com/Open-EO/openeo-python-client/tree/master/examples)
-* [Example Jupyter Notebooks](https://github.com/Open-EO/openeo-python-client/tree/master/examples/notebooks)
+* [openEO Community Examples](https://github.com/Open-EO/openeo-community-examples)
 * [Official openEO Python Client Library Documentation](https://open-eo.github.io/openeo-python-client/)
 * [Repository on GitHub](https://github.com/Open-EO/openeo-python-client)

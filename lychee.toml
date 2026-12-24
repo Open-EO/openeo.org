@@ -17,7 +17,6 @@ exclude = [
   '^file://.*/documentation/[^/]+/processes\.html',
   '^file://.*/developers/api/reference\.html',
   '^https://processes\.openeo\.org/.*#',
-  '^https://docs\.openeo\.cloud/processes/.*#',
   '^https://docs\.terrascope\.be/.*#',
 ]
 

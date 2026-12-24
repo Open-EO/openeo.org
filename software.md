@@ -30,7 +30,7 @@ Data and infrastructure providers can host their own instance of the openEO API:
 * [Sentinel Hub](https://github.com/Open-EO/openeo-sentinelhub-python-driver) (by Sinergise)
 * [WCPS (rasdaman)](https://github.com/Open-EO/openeo-wcps-driver) (by EURAC)
 * [R back-end](https://github.com/Open-EO/openeo-r-backend) (by WWU) - discontinued until further notice (last version: 0.3)
-* [TensorLakeHouse](https://github.com/IBM/tensorlakehouse-openeo-driver) (by IBM Research)
+* [TensorLakeHouse](https://github.com/0xGoerliMainnet/tensorlakehouse-openeo-driver) (by IBM Research) - original repository removed, link points to an unofficial copy (last update: May 2024)
 
 See the [**getting started guide for back-end providers**](/documentation/1.0/developers/backends/getting-started.md) for more information.
 

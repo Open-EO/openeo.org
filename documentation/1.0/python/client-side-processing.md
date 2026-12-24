@@ -3,7 +3,7 @@
 ## Background
 
 The client-side processing functionality allows to test and use openEO with its processes locally, i.e. without any connection to an openEO back-end.
-It relies on the projects [openeo-pg-parser-networkx](https://github.com/Open-EO/openeo-pg-parser-networkx>), which provides an openEO process graph parsing tool, and [openeo-processes-dask](https://github.com/Open-EO/openeo-processes-dask), which provides an Xarray and Dask implementation of most openEO processes.
+It relies on the projects [openeo-pg-parser-networkx](https://github.com/Open-EO/openeo-pg-parser-networkx), which provides an openEO process graph parsing tool, and [openeo-processes-dask](https://github.com/Open-EO/openeo-processes-dask), which provides an Xarray and Dask implementation of most openEO processes.
 
 ## Installation
 
@@ -178,7 +178,7 @@ result_ndvi = ndvi_median.execute()
 
 ## Client-Side Processing Example Notebooks
 
-* [From the openEO Python Client repo](https://github.com/Open-EO/openeo-python-client/tree/master/examples/notebooks/Client_Side_Processing)
+* [From the openEO Python Client repo](https://github.com/Open-EO/openeo-python-client/tree/master/examples/archive/notebooks/Client_Side_Processing)
 * [From the Cubes and Clouds repo](https://github.com/EO-College/cubes-and-clouds/blob/main/lectures/3.1_data_processing/exercises/_alternatives/31_data_processing_stac.ipynb)
 
 ## Additional Information
@@ -187,5 +187,5 @@ Additional information and resources about the openEO Python Client Library:
 
 * [Official openEO Python Client Library Documentation](https://open-eo.github.io/openeo-python-client/)
 * [Example Python scripts](https://github.com/Open-EO/openeo-python-client/tree/master/examples)
-* [Example Jupyter Notebooks](https://github.com/Open-EO/openeo-python-client/tree/master/examples/notebooks)
+* [openEO Community Examples](https://github.com/Open-EO/openeo-community-examples)
 * [Repository on GitHub](https://github.com/Open-EO/openeo-python-client)

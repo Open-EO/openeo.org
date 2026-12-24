@@ -8,7 +8,7 @@ author: Marius Appel
 On Jan 22-24, the [Institute for Geoinformatics](https://www.uni-muenster.de/Geoinformatics/en/index.html) at the University of Muenster hosted
 the _second week of intense collaboration_. 16 developers from 8 partners worked on implementing the proof of concept use cases for different clients and backends, improving the core API, and connecting the clients to different backends. 
 
-We continued implementing the [GeoTrellis](https://github.com/Open-EO/openeo-geopyspark-driver), [WCPS](https://github.com/Open-EO/openeo-wcps-driver), [GRASS GIS](https://github.com/Open-EO/openeo-grassgis-driver), and [Sentinel Hub](https://github.com/Open-EO/openeo-sentinelhub-driver) backend drivers and a [Python client](https://github.com/Open-EO/openeo-python-client) for OpenEO, which we started during our [meeting in December at VITO](http://openeo.org/openeo/news/2017/12/18/VITO_meeting.html).
+We continued implementing the [GeoTrellis](https://github.com/Open-EO/openeo-geopyspark-driver), [WCPS](https://github.com/Open-EO/openeo-wcps-driver), [GRASS GIS](https://github.com/Open-EO/openeo-grassgis-driver), and [Sentinel Hub](https://github.com/Open-EO/openeo-sentinelhub-driver) backend drivers and a [Python client](https://github.com/Open-EO/openeo-python-client) for OpenEO, which we started during our [meeting in December at VITO](./2017-12-18-VITO_meeting.md).
 
 Besides many improvements in the proof of concept implementations, this week resulted in two more prototypical OpenEO clients:  
 

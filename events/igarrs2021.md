@@ -43,11 +43,11 @@ General Python documentation:
 
 Basics:
 
-<https://github.com/Open-EO/openeo-python-client/blob/master/examples/notebooks/openeo-terrascope-webinar.ipynb>
+<https://github.com/Open-EO/openeo-python-client/blob/master/examples/archive/notebooks/openeo-terrascope-webinar.ipynb>
 
 More advanced:
 
-<https://github.com/VITObelgium/notebook-samples/blob/master/tools/openEO/openeo-showcase.ipynb>
+<https://github.com/VITObelgium/notebook-samples/blob/c398fd97d2deb938cc48515b694429e98664a271/tools/openEO/openeo-showcase.ipynb>
 
 ## R client
 
@@ -55,7 +55,7 @@ More advanced:
 
 Demonstration notebook:
 
-<https://github.com/VITObelgium/notebook-samples/blob/master/tools/openEO/openeo-r-client.ipynb>
+<https://github.com/VITObelgium/notebook-samples/blob/c398fd97d2deb938cc48515b694429e98664a271/tools/openEO/openeo-r-client.ipynb>
 
 ## openEO user interfaces
 
@@ -67,7 +67,7 @@ Demonstration notebook:
 
 Using predefined 'higher level' services:
 
-<https://github.com/VITObelgium/notebook-samples/blob/master/Terrascope/Beginner/OpenEO_CropCalendarService.ipynb>
+<https://github.com/VITObelgium/notebook-samples/blob/c398fd97d2deb938cc48515b694429e98664a271/Terrascope/Beginner/OpenEO_CropCalendarService.ipynb>
 
 Creating 'higher level' services:
 
